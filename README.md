@@ -88,10 +88,18 @@ extension, and a developer key (*Monkey C: Generate Developer Key*).
    in over USB and copy the `.prg` into `GARMIN/APPS/` on the watch. Unplug it,
    and the app appears in your apps list.
 
+**Fenix 7 Pro Solar:** the app is set up for this watch. Garmin's device id
+for the Wi-Fi-less fēnix 7 Pro Solar is `fenix7pronowifi`, and the Sapphire
+Solar (Wi-Fi) model is `fenix7pro`. Both are in `manifest.xml`. In the SDK
+Manager, download the device files for whichever one you have. If you're
+not sure which it is, look under *Settings → System → About* on the watch.
+On the Fenix, START is the top-right button, MENU is a long press on the
+middle-left (UP) button, and BACK is bottom right.
+
 Command-line build:
 
 ```bash
-monkeyc -f monkey.jungle -d fenix7 -o bin/CprHelper.prg -y /path/to/developer_key.der
+monkeyc -f monkey.jungle -d fenix7pronowifi -o bin/CprHelper.prg -y /path/to/developer_key.der
 ```
 
 ## Project layout
