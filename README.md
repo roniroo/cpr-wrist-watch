@@ -74,6 +74,8 @@ guide, and calibrate it on a manikin if you can.
 
 ## Building and installing
 
+> Full developer guide (simulator, sideloading, debugging, tests): **[DEV.md](DEV.md)**
+
 You need the [Connect IQ SDK](https://developer.garmin.com/connect-iq/sdk/)
 (the SDK Manager also downloads device files), VS Code with the **Monkey C**
 extension, and a developer key (*Monkey C: Generate Developer Key*).
