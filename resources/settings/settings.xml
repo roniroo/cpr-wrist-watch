@@ -1,0 +1,21 @@
+<settings>
+    <setting propertyKey="@Properties.bpm" title="@Strings.SettingBpm">
+        <settingConfig type="numeric" min="80" max="140" />
+    </setting>
+    <setting propertyKey="@Properties.sound" title="@Strings.SettingSound">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.vibrate" title="@Strings.SettingVibrate">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.units" title="@Strings.SettingUnits">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.UnitsAuto</listEntry>
+            <listEntry value="1">@Strings.UnitsCm</listEntry>
+            <listEntry value="2">@Strings.UnitsIn</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.depthCal" title="@Strings.SettingDepthCal">
+        <settingConfig type="numeric" min="50" max="200" />
+    </setting>
+</settings>

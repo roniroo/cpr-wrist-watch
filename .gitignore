@@ -1,0 +1,7 @@
+bin/
+*.prg
+*.iq
+*.der
+*.pem
+developer_key*
+__pycache__/

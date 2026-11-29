@@ -1,0 +1,7 @@
+<properties>
+    <property id="bpm" type="number">120</property>
+    <property id="sound" type="boolean">true</property>
+    <property id="vibrate" type="boolean">true</property>
+    <property id="units" type="number">0</property>
+    <property id="depthCal" type="number">100</property>
+</properties>

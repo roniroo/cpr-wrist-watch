@@ -1,0 +1,11 @@
+<strings>
+    <string id="AppName">CPR Helper</string>
+    <string id="SettingBpm">Metronome rate (compressions/min, 80-140)</string>
+    <string id="SettingSound">Metronome beep</string>
+    <string id="SettingVibrate">Metronome vibration</string>
+    <string id="SettingUnits">Depth units</string>
+    <string id="UnitsAuto">Auto (watch setting)</string>
+    <string id="UnitsCm">Centimeters</string>
+    <string id="UnitsIn">Inches</string>
+    <string id="SettingDepthCal">Depth calibration % (100 = none)</string>
+</strings>
