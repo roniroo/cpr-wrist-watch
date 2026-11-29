@@ -27,7 +27,7 @@ module Fmt {
         return Graphics.COLOR_WHITE;
     }
 
-    function centerText(dc as Graphics.Dc, y as Number, font, text as String, color as Number) as Void {
+    function centerText(dc as Graphics.Dc, y as Number, font as Graphics.FontType, text as String, color as Number) as Void {
         dc.setColor(color, Graphics.COLOR_TRANSPARENT);
         dc.drawText(dc.getWidth() / 2, y, font, text,
             Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);

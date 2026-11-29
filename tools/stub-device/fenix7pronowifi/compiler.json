@@ -1,0 +1,23 @@
+{
+  "deviceId": "fenix7pronowifi",
+  "displayName": "fenix 7 Pro Solar (compile-check stub)",
+  "deviceFamily": "round-260x260",
+  "worldWidePartNumber": "006-B4536-00",
+  "orientation": "landscape",
+  "bitsPerPixel": 8,
+  "resolution": {"width": 260, "height": 260},
+  "launcherIcon": {"width": 70, "height": 70},
+  "antiAliasedFontSupport": true,
+  "alphaBlendingSupport": false,
+  "appTypes": [
+    {"type": "watchApp", "memoryLimit": 786432, "prgLimit": 1048576},
+    {"type": "watchFace", "memoryLimit": 131072},
+    {"type": "datafield", "memoryLimit": 131072},
+    {"type": "widget", "memoryLimit": 786432},
+    {"type": "background", "memoryLimit": 65536}
+  ],
+  "partNumbers": [
+    {"number": "006-B4536-00", "connectIQVersion": "5.0.0", "firmwareVersion": 1000,
+     "languages": [{"code": "eng", "fontSet": "ww"}]}
+  ]
+}

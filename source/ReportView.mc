@@ -19,9 +19,9 @@ class ReportView extends WatchUi.View {
         return _pages.size();
     }
 
-    private function val(r as Dictionary, key as String, dflt) {
+    private function val(r as Dictionary, key as String, dflt as Object) as Object {
         var v = r.get(key);
-        return v == null ? dflt : v;
+        return v == null ? dflt : v as Object;
     }
 
     private function okColor(pct as Number) as Number {

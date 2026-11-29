@@ -96,7 +96,7 @@ module Settings {
         return dflt;
     }
 
-    function write(key as String, value) as Void {
+    function write(key as String, value as Application.Properties.ValueType) as Void {
         try {
             Application.Properties.setValue(key, value);
         } catch (e) {

@@ -99,7 +99,7 @@ class CprSession {
         }
         var report = buildReport();
         try {
-            Application.Storage.setValue("lastReport", report);
+            Application.Storage.setValue("lastReport", report as Dictionary<Application.Storage.KeyType, Application.Storage.ValueType>);
         } catch (e) {
         }
         return report;
@@ -215,7 +215,8 @@ class CprSession {
         if (accel == null || accel.x == null || accel.y == null || accel.z == null) { return; }
         var events = (_detector as CompressionDetector).addSamples(accel.x, accel.y, accel.z);
         for (var i = 0; i < events.size(); i++) {
-            onCompression(events[i][0], events[i][1], events[i][2]);
+            var ev = events[i] as Array;
+            onCompression(ev[0] as Float, ev[1] as Float, ev[2] as Number);
         }
         if (events.size() > 0) {
             _lastCompressionWallMs = System.getTimer();

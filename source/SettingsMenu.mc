@@ -44,7 +44,7 @@ class SettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
             } catch (e) {
             }
             if (report instanceof Dictionary) {
-                var rv = new ReportView(report);
+                var rv = new ReportView(report as Dictionary);
                 WatchUi.pushView(rv, new ReportDelegate(rv), WatchUi.SLIDE_LEFT);
             } else {
                 item.setSubLabel("None yet");
